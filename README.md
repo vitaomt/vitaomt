@@ -9,6 +9,8 @@
 
 💸 Cofundei e desenvolvi produtos **SaaS** para profissionais técnicos: **[Precificando](https://precificando.com.br)** e Padronizando.
 
+🪙 Criei o **[Quilate](https://github.com/trivixlabs/quilate)**, projeto de código aberto da **[Trivix Labs](https://github.com/trivixlabs)**: acompanha uma carteira de cripto, lê uma comunidade do Telegram e dá um veredito diário por moeda. Backend em Python (FastAPI), dashboard em React e app no notch do macOS em Swift.
+
 🤖 Aplicando **IA** a processos de gestão pública: classificação de protocolos, sistemas RAG e consultas em linguagem natural ao banco de dados.
 
 ### 🛠️ Stack
