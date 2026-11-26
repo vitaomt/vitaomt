@@ -17,4 +17,4 @@
 `PHP` · `Laravel` · `Oracle / PL-SQL` · `MySQL` · `APIs REST/GraphQL` · `Livewire` · `JavaScript` · `React` · `Node.js` · `AWS / Oracle Cloud`
 
 ### 📫 Onde me encontrar
-**[LinkedIn](https://www.linkedin.com/in/vitaomt/)** · vitaomt@gmail.com
+**[Site e portfólio: trigus.dev](https://trigus.dev)** · **[LinkedIn](https://www.linkedin.com/in/vitaomt/)** · vitaomt@gmail.com
