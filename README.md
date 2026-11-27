@@ -2,7 +2,7 @@
 
 **Tech Lead Laravel e IA aplicada.** Coordeno a TI de uma autarquia federal desde 2016 e atendo empresas pela [Trigus Tech](https://trigus.dev). Também já fui sócio de uma software house.
 
-🏛️ Escrevi quase todo o código de um ERP em produção desde 2016 e respondo por todo o ciclo dele, da arquitetura ao deploy: cobrança, atendimento, fiscalização e integrações.
+🏛️ Desenvolvo e coordeno um ERP em produção desde 2016 e respondo por todo o ciclo dele, da arquitetura ao deploy: cobrança, atendimento, fiscalização e integrações.
 
 📊 Construí um **Portal da Transparência com painel estatístico (BI)** ligado direto ao ERP: financeiro, fiscalização, 32 mil+ protocolos e dados abertos (JSON/CSV/XLSX), conforme a IN TCU 84/2020 e a LAI.
 
