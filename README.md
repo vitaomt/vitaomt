@@ -1,11 +1,10 @@
 ## Olá, eu sou o Vitor (Vitão) Trigo 👋
 
-**Coordenador de TI & Tech Lead.** Lidero a Tecnologia da Informação do CRECI/ES (autarquia federal). Também já fui sócio de uma software house.
+**Tech Lead Laravel e IA aplicada.** Coordeno a TI de uma autarquia federal desde 2016 e atendo empresas pela [Trigus Tech](https://trigus.dev). Também já fui sócio de uma software house.
 
-🏛️ Lidero uma equipe de 3 desenvolvedores e respondo por todo o ciclo dos sistemas de um conselho que regula **9.100+ corretores** e **1.000+ imobiliárias** no Espírito Santo.
+🏛️ Lidero uma equipe de 3 desenvolvedores e respondo por todo o ciclo de um ERP em produção desde 2016: cobrança, atendimento, fiscalização e integrações.
 
-📊 Construí o **Portal da Transparência + Painel de Inteligência Estatística (BI)** do CRECI/ES: financeiro, fiscalização, 32 mil+ protocolos e dados abertos (JSON/CSV/XLSX), em conformidade com a IN TCU 84/2020 e a LAI.
-👉 **[Veja funcionando](https://area-restrita.crecies.gov.br/portal_da_transparencia/relatorios_graficos_geral)**
+📊 Construí um **Portal da Transparência com painel estatístico (BI)** ligado direto ao ERP: financeiro, fiscalização, 32 mil+ protocolos e dados abertos (JSON/CSV/XLSX), conforme a IN TCU 84/2020 e a LAI.
 
 💸 Cofundei e desenvolvi produtos **SaaS** para profissionais técnicos: **[Precificando](https://precificando.com.br)** e Padronizando.
 
